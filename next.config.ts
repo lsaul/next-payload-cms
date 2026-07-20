@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
   sassOptions: {
     loadPaths: ['./node_modules/@payloadcms/ui/dist/scss/'],
   },
+  allowedDevOrigins: ['192.168.1.67'],
   images: {
     localPatterns: [
       {

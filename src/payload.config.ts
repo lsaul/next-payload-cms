@@ -1,5 +1,5 @@
 // import { sqliteAdapter } from '@payloadcms/db-sqlite'
-import { postgresAdapter } from '@payloadcms/db-postgres'
+import { vercelPostgresAdapter } from '@payloadcms/db-vercel-postgres'
 import sharp from 'sharp'
 import path from 'path'
 import { buildConfig, PayloadRequest } from 'payload'
@@ -63,9 +63,7 @@ export default buildConfig({
   //     url: process.env.DATABASE_URL || '',
   //   },
   // }),
-  db: postgresAdapter({
-    // Postgres-specific arguments go here.
-    // `pool` is required.
+  db: vercelPostgresAdapter({
     pool: {
       connectionString: process.env.DATABASE_URL,
     },
